@@ -56,7 +56,7 @@ async function main() {
       printTable(rows);
     }
   } catch (error) {
-    console.error("Error calling getProjectRecap:", error);
+    console.error("Error calling getFundingRounds:", error);
   }
 
   // Get the funding round investors
@@ -89,7 +89,7 @@ async function main() {
       }
     }
   } catch (error) {
-    console.error("Error calling getProjectRecap:", error);
+    console.error("Error calling getFundingRoundsInvestors:", error);
   }
 
   // Get the acquisition deals
